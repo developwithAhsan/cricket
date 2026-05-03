@@ -1,0 +1,6 @@
+{
+  "name": "CricStreamLive",
+  "description": "Live cricket streaming, real-time scores, and the latest cricket news. Watch PTV Sports, Sky Sports, and Star Sports live.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Live Streaming", "Real-time scores", "Cricket News", "SEO Optimized"]
+}

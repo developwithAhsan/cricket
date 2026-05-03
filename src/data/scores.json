@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "match": "IND vs AUS",
+    "series": "Border-Gavaskar Trophy",
+    "score": "IND 342/4 (82.1)",
+    "status": "LIVE",
+    "venue": "BGT Stadium, Sydney"
+  },
+  {
+    "id": "2",
+    "match": "PAK vs ENG",
+    "series": "Pakistan Tour of England",
+    "score": "PAK 210/10 & 142/3",
+    "status": "DAY 4 - LUNCH",
+    "venue": "Old Trafford, Manchester"
+  },
+  {
+    "id": "3",
+    "match": "NZ vs SL",
+    "series": "One Day International",
+    "score": "NZ 289/6 (50.0)",
+    "status": "NZ WON BY 24 RUNS",
+    "venue": "Eden Park, Auckland"
+  }
+]

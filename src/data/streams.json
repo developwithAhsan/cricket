@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ptv-sports",
+    "title": "PTV Sports",
+    "description": "Live cricket action from Pakistan's premier sports channel.",
+    "directUrl": "https://streamcrichd.com/update/ptv.php",
+    "iframe": "<iframe src=\"https://streamcrichd.com/update/ptv.php\" width=\"100%\" height=\"100%\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" frameborder=\"0\" allowfullscreen allow=\"autoplay; encrypted-media\"></iframe>",
+    "category": "Live Sports"
+  },
+  {
+    "id": "sky-sports-cricket",
+    "title": "Sky Sports Cricket",
+    "description": "Premium cricket coverage including ICC events and IPL.",
+    "directUrl": "https://streamcrichd.com/update/skys2.php",
+    "iframe": "<iframe src=\"https://streamcrichd.com/update/skys2.php\" width=\"100%\" height=\"100%\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" frameborder=\"0\" allowfullscreen allow=\"autoplay; encrypted-media\"></iframe>",
+    "category": "Live Sports"
+  },
+  {
+    "id": "star-sports-1-hindi",
+    "title": "Star Sports 1 Hindi",
+    "description": "The best of cricket streaming with Hindi commentary.",
+    "directUrl": "https://streamcrichd.com/update/star1hi.php",
+    "iframe": "<iframe src=\"https://streamcrichd.com/update/star1hi.php\" width=\"100%\" height=\"100%\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" frameborder=\"0\" allowfullscreen allow=\"autoplay; encrypted-media\"></iframe>",
+    "category": "Live Sports"
+  },
+  {
+    "id": "willow-cricket",
+    "title": "Willow Cricket",
+    "description": "Exclusive cricket coverage for the US and Canada regions.",
+    "directUrl": "https://streamcrichd.com/update/willowcricket.php",
+    "iframe": "<iframe src=\"https://streamcrichd.com/update/willowcricket.php\" width=\"100%\" height=\"100%\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" frameborder=\"0\" allowfullscreen allow=\"autoplay; encrypted-media\"></iframe>",
+    "category": "Live Sports"
+  },
+  {
+    "id": "star-sports",
+    "title": "Star Sports",
+    "description": "Standard Star Sports coverage for international matches.",
+    "directUrl": "https://streamcrichd.com/update/star.php",
+    "iframe": "<iframe src=\"https://streamcrichd.com/update/star.php\" width=\"100%\" height=\"100%\" marginheight=\"0\" marginwidth=\"0\" scrolling=\"no\" frameborder=\"0\" allowfullscreen allow=\"autoplay; encrypted-media\"></iframe>",
+    "category": "Live Sports"
+  }
+]

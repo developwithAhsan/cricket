@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #F97316;
+  --color-brand-muted: #431407;
+  --color-bg-dark: #0F172A;
+  --color-bg-card: #1E293B;
+  --color-bg-accent: #334155;
+  
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-slate-50 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-bg-card border border-white/10 rounded-xl shadow-lg;
+  }
+  
+  .tech-button {
+    @apply px-6 py-2 bg-brand text-white font-bold rounded-md transition-all active:scale-95 hover:brightness-110 flex items-center gap-2 uppercase tracking-wider text-xs;
+  }
+
+  .nav-link {
+    @apply text-slate-400 hover:text-white transition-colors font-semibold uppercase tracking-widest text-[11px];
+  }
+
+  .section-title {
+    @apply text-[11px] uppercase text-slate-400 font-bold tracking-[0.1em] border-b border-white/5 pb-4 mb-6;
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "n1",
+    "title": "Virat Kohli Scores 81st Century",
+    "summary": "The king of modern cricket reached another milestone in the second test against Australia.",
+    "date": "2026-05-03",
+    "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=600&auto=format&fit=crop",
+    "category": "Players"
+  },
+  {
+    "id": "n2",
+    "title": "IPL 2026: Mega Auction Dates Finalized",
+    "summary": "BCCI announces the dates for the upcoming mega auction set to take place in Riyadh.",
+    "date": "2026-05-02",
+    "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=600&auto=format&fit=crop",
+    "category": "Tournaments"
+  }
+]

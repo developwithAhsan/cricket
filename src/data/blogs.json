@@ -1,0 +1,22 @@
+[
+  {
+    "id": "b1",
+    "title": "The Evolution of T20 Cricket Strategy",
+    "content": "Cricket has changed significantly since the inception of the T20 format. In this blog, we explore how teams are now focusing on power-play dominance and death-over specialists...",
+    "author": "Cricket Expert",
+    "date": "2026-05-01",
+    "category": "Analysis",
+    "tags": ["T20", "Strategy", "Cricket"],
+    "image": "https://images.unsplash.com/photo-1624555130581-1d9cca783bc0?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "b2",
+    "title": "Top 10 Stadiums Every Cricket Fan Must Visit",
+    "content": "From the historic Lord's to the massive Narendra Modi Stadium, here is a list of stadiums that offer the best atmosphere for any cricket enthusiast...",
+    "author": "Sports Traveler",
+    "date": "2026-04-28",
+    "category": "Lifestyle",
+    "tags": ["Stadiums", "Travel", "BucketList"],
+    "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=800&auto=format&fit=crop"
+  }
+]
